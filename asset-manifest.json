@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/API-Checkpoint/static/css/main.6020d83f.css",
+    "main.js": "/API-Checkpoint/static/js/main.1e670cc0.js",
+    "index.html": "/API-Checkpoint/index.html",
+    "main.6020d83f.css.map": "/API-Checkpoint/static/css/main.6020d83f.css.map",
+    "main.1e670cc0.js.map": "/API-Checkpoint/static/js/main.1e670cc0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6020d83f.css",
+    "static/js/main.1e670cc0.js"
+  ]
+}
